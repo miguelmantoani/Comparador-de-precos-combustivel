@@ -27,7 +27,7 @@ O projeto resolve um problema cotidiano: a volatilidade dos preços de combustí
 2. Crie e ative seu ambiente virtual:
      ```bash
      python -m venv venv
-.\venv\Scripts\activate
+    .\venv\Scripts\activate
 
 3. Instale as dependências:
      ```bash
@@ -43,4 +43,5 @@ Miguel Ferreira Mantoani
 Graduando em Ciência da Computação (2026)
 
 https://github.com/miguelmantoani
+
 https://www.linkedin.com/in/miguel-ferreira-mantoani-39a77b245/
